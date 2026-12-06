@@ -9,7 +9,7 @@ A one-line joke generator for make.fun's Viral AI One-Line Jokes bounty: it writ
 ## Run it
 
 ```sh
-python3 generate.py
+python3 main.py
 ```
 
 ---
